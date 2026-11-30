@@ -18,7 +18,7 @@ Ex-maintainer of [TorrentPier](https://github.com/torrentpier/torrentpier), an o
 ---
 
 **Web:** [belomaxorka.dev](https://belomaxorka.dev) · [Forgejo](https://git.belomaxorka.dev/belomaxorka)<br>
-**Contacts:** [Telegram](https://t.me/belomaxorka) · [ascouted@gmail.com](mailto:ascouted@gmail.com) · Discord `belomaxorka`
+**Contacts:** [Telegram](https://t.me/belomaxorka) · [hi@belomaxorka.dev](mailto:hi@belomaxorka.dev) · Discord `belomaxorka`
 
 <a href="https://belomaxorka.dev"><img src="https://belomaxorka.dev/88x31/rack.gif" width="88" height="31" alt="belomaxorka · rack"></a>
 <a href="https://belomaxorka.dev"><img src="https://belomaxorka.dev/88x31/terminal.gif" width="88" height="31" alt="belomaxorka · whoami"></a>
